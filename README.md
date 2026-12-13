@@ -1,5 +1,3 @@
-# transformers-from-scratch-pytorch
-From-scratch PyTorch implementations of BPE Tokenizers, Self-Attention, and Decoder-Only Transformers (GPT)
 # Transformers From Scratch in PyTorch
 
 From-scratch PyTorch implementations of core Large Language Model components, built without high-level wrapper libraries (`transformers`) to study tensor mechanics, attention scaling, and training dynamics.
